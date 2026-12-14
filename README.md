@@ -166,6 +166,7 @@ quality. Use the [comparison sheet](EVALUATING.md) to record your own edit, revi
 - [Creatomate MCP](https://creatomate.com/docs/fundamentals/getting-started/mcp-integration) - Connects an assistant to one hosted project to browse, draft and refine templates and inspect renders. *(hosted service)*
 - [DaVinci Resolve MCP](https://github.com/samuelgursky/davinci-resolve-mcp) - Drives Resolve Studio through its official scripting API: timeline, media pool, render, grade, Fusion, Fairlight. *(MIT · 2.0k★)*
 - [ElevenLabs MCP](https://github.com/elevenlabs/elevenlabs-mcp) - Official server for speech synthesis, dubbing and voice cloning — the audio half of a video pipeline. *(MIT · 1.5k★)*
+- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) - Local MCP server that turns long videos into captioned vertical shorts; the assistant picks the moments. *(MIT)*
 - [JSON2Video MCP](https://json2video.com/docs/v2/help-for-ai-agents/mcp-server) - Offers remote and local connections for rendering, job status, movie validation, saved templates and media upload. *(hosted service · optional local client)*
 - [Kinocut](https://github.com/KyaniteLabs/kinocut) - Guardrailed local editing server over FFmpeg with repurposing tools, a Python client and a CLI. *(Apache-2.0 · 99★)*
 - [MakeMyClip Editor](https://github.com/MakeMyClip/editor) - Lets an agent trim clips in a local timeline, move the following shot and export the revised MP4 through FFmpeg. *(MIT · 11★, checked 2026-11-16)*
