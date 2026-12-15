@@ -122,6 +122,7 @@
 | [剪灵/SoulCut](https://github.com/0xhappyboy/SoulCut/releases/latest) | 桌面 | 一款免费的非线性音视频编辑系统, 内置了多种视频特效（如特效、滤镜、转场和运镜效果）,并支持利用锚点、时间戳和关键帧实现线性动画功能, 支持LLM对时间线中轨道块的控制. | Windows/MacOS/Linux | 免费 | 7/10 |
 | [shortshort](https://www.shortshort.io/) | 网页 | 上传一段长视频（演讲、播客、课程），按完整句子选出 15–90 秒片段，跟随人脸重构为 9:16 竖屏并加逐词字幕，导出 1080×1920 MP4 | 网页 | 免费+付费 | 7/10 |
 | [Clipping AI](https://clippingai.org/) | 网页 | 浏览器端长访谈/播客高光切片工具：按语音转写自动挑片段、主动说话人追踪重构 9:16 竖屏、逐词字幕与按词微调起止，本地渲染导出 1080p 无水印 MP4 | 网页 | 免费+付费 | 7.5/10 |
+| [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) | 开源 | MCP 服务器：Claude 等 AI 读转写稿，为长视频（播客、访谈、演讲、直播、产品演示）挑选片段并在本地切成带字幕和品牌样式的竖屏短片：逐词对齐剪切、按镜头自动重构 9:16/4:5/1:1/16:9、7 种动态字幕与品牌套件，需 uv 与 ffmpeg（MIT，2026-12 仍在更新） | Win/Mac/Linux | 免费 | 8/10 |
 
 #### 剪辑辅助提效（单点增强）
 
